@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?xml-stylesheet type="text/css" href="style.css"?>
+<body>
+    <h1>My First Web Page</h1>
+    <p>Name: Kanapong Tektrakul</p>
+    <p>Hobby: watching Youtube</p>
+    <a>Movie: Obsession (https://www.youtube.com/watch?v=gMC8kkwbIQQ)</a>
+    <a>Music: Night dancer (https://www.youtube.com/watch?v=kagoEGKHZvU)</a>
+</body>
